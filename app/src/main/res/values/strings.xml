@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سجل ديوني الذكي</string>
+    <string name="app_tagline">إدارة ديونك وتنظيم التزاماتك بكل سهولة</string>
+    <string name="features_title">المميزات</string>
+    <string name="built_with">تم بناء هذا التطبيق تلقائيًا عبر GitForge</string>
+    <string-array name="features">
+        <item>تسجيل الديون بدقة</item>
+        <item>تنبيهات بمواعيد السداد</item>
+        <item>متابعة المبالغ المتبقية</item>
+        <item>تقارير مالية ملخصة</item>
+    </string-array>
+</resources>
